@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
   <title>Jonathan Jongbin Kim</title>
-  <meta name="description" content="Jonathan Kim (Jongbin Kim) — KAIST undergraduate. Interested in the fundamental principles of learning, reasoning, and computation, with a particular focus on world models and reinforcement learning." />
+  <meta name="description" content="Jonathan Jongbin Kim, KAIST undergraduate. Research on learning, reasoning, and how AI can expand human imagination and inquiry." />
   <link rel="icon" href="favicon.svg?v=f11f99e826d6" type="image/svg+xml" />
   <script>
     // Apply a saved preference before painting; CSS handles the system default.
@@ -15,8 +15,8 @@
     } catch { /* Fall back to the system theme. */ }
   </script>
   <!-- Refresh these content hashes when the corresponding asset changes. -->
-  <link rel="stylesheet" href="style.css?v=1c54a7bf0549" />
-  <script src="script.js?v=48775669b915" defer></script>
+  <link rel="stylesheet" href="style.css?v=24a28c36a687" />
+  <script src="script.js?v=42e79c2eec52" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -68,8 +68,8 @@
             <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>KAIST · Electrical Engineering &amp; Computer Science</p>
             <h1 id="home-heading">Jonathan J. Kim</h1>
             <p class="full-name">Jonathan Jongbin Kim</p>
-            <p class="hero-statement">Learning, reasoning,<br /> <em>and computation.</em></p>
-            <p class="hero-description">Interested in the fundamental principles of learning, reasoning, and computation, with a particular focus on world models and reinforcement learning.</p>
+            <p class="hero-statement">Understanding intelligence,<br /> <em>expanding possibilities.</em></p>
+            <p class="hero-description">I study how intelligence learns, reasons, and acts in a world, and how the systems we build can expand what people imagine and create.</p>
             <div class="hero-actions">
               <div class="social-links" aria-label="Connect with me">
                 <a class="social-link" href="https://github.com/kimjongbin0209-ship-it" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tooltip="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg></a>
@@ -83,8 +83,8 @@
                 </details>
               </div>
               <div class="cv-links" aria-label="Curriculum vitae">
-                <a href="resume_en_research.pdf?v=51c7467635c8" target="_blank" rel="noopener noreferrer">CV (EN) <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
-                <a href="resume_kr.pdf?v=3e171e0d6479" target="_blank" rel="noopener noreferrer" lang="ko">CV (한국어) <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+                <a href="resume_en_research.pdf?v=3bc1e24ea01d" target="_blank" rel="noopener noreferrer">CV (EN) <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+                <a href="resume_kr.pdf?v=47b8ad9e9325" target="_blank" rel="noopener noreferrer" lang="ko">CV (한국어) <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
               </div>
             </div>
           </div>
@@ -99,7 +99,7 @@
       <div class="container home-index">
         <div class="index-heading"><h2>Explore</h2><span>A little more about my work and background</span></div>
         <a class="index-row" href="#about"><span class="index-number">01</span><span class="index-title">About me</span><span class="index-description">Background, interests &amp; what drives my work</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
-        <a class="index-row" href="#research"><span class="index-number">02</span><span class="index-title">Research &amp; projects</span><span class="index-description">Reinforcement learning · Recommendation · Generative models</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+        <a class="index-row" href="#research"><span class="index-number">02</span><span class="index-title">Research &amp; projects</span><span class="index-description">Learning &amp; reasoning · Generative models · 3D scenes</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
         <a class="index-row" href="#publications"><span class="index-number">03</span><span class="index-title">Publications</span><span class="index-description">KCC 2024 · KSC 2024</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
       </div>
     </section>
@@ -117,15 +117,48 @@
           <strong>learning, reasoning, and computation</strong>, with a
           particular focus on <strong>world models and reinforcement learning</strong>.
         </p>
-        <p>
-          I am drawn to research that questions the assumptions behind
-          how models learn and reason. My interests include learning
-          principles, novel architectures, and reasoning mechanisms,
-          as well as representation learning, planning, and decision-making.
-          I value mathematical elegance and explanatory power, and hope
-          to study ideas that open new ways of thinking about learning
-          and intelligence.
-        </p>
+        <h3 id="philosophy-heading">Research Philosophy</h3>
+        <ul class="research-interests philosophy-questions">
+          <li>What does it mean for an intelligence to understand a world?</li>
+          <li>What makes an artificial world meaningful to a human being?</li>
+        </ul>
+        <fieldset class="philosophy-map" aria-labelledby="philosophy-heading">
+          <input class="philosophy-choice" type="radio" name="philosophy-perspective" id="perspective-science" aria-controls="science-perspective" checked />
+          <input class="philosophy-choice" type="radio" name="philosophy-perspective" id="perspective-engineering" aria-controls="engineering-perspective" />
+          <input class="philosophy-choice" type="radio" name="philosophy-perspective" id="perspective-philosophy" aria-controls="philosophy-perspective" />
+          <div class="philosophy-diagram">
+            <svg class="philosophy-lines" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <path d="M200 0 100 200H300Z" />
+            </svg>
+            <label class="philosophy-node" for="perspective-science">
+              <strong>Science</strong><span>Understanding</span>
+            </label>
+            <label class="philosophy-node" for="perspective-engineering">
+              <strong>Engineering</strong><span>Realization</span>
+            </label>
+            <label class="philosophy-node" for="perspective-philosophy">
+              <strong>Philosophy</strong><span>Direction</span>
+            </label>
+          </div>
+          <div class="philosophy-details">
+            <section class="philosophy-panel" id="science-perspective">
+              <h4>What can a learning rule explain?</h4>
+              <p>In the memory maze, the agent chose its actions with almost equal probability. I compared learning rules and ran control experiments to understand why.</p>
+              <a class="text-link" href="https://github.com/kimjongbin0209-ship-it/discoSpatial" target="_blank" rel="noopener noreferrer">DiscoSpatial <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+            </section>
+            <section class="philosophy-panel" id="engineering-perspective">
+              <h4>What happens when we build it?</h4>
+              <p>In our text-to-3D project, we moved the camera away from its starting view. Measuring where gaps appeared in the scene gave us a way to compare different approaches.</p>
+              <a class="text-link" href="https://github.com/kimjongbin0209-ship-it/SceneGen" target="_blank" rel="noopener noreferrer">SceneGen <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+            </section>
+            <section class="philosophy-panel" id="philosophy-perspective">
+              <h4>What is worth making possible?</h4>
+              <p>We built a viewer that shows each edit alongside the rule that prompted it. I wanted people to be able to look through the sequence and decide for themselves what the edits preserve.</p>
+              <a class="text-link" href="https://github.com/kimjongbin0209-ship-it/modern-art-AI-analysis" target="_blank" rel="noopener noreferrer">The Geometry of Creativity <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+            </section>
+          </div>
+        </fieldset>
+        <p>A fictional world made me think more carefully about human dignity and my own values. That experience made me curious about how the worlds we build might give people more room to imagine, reflect, and create.</p>
       </div>
     </section>
 <section id="research" class="section" data-page="Research & Projects" aria-labelledby="research-heading">
@@ -149,6 +182,40 @@
           </div>
           <section class="project-group" aria-labelledby="major-projects-heading">
             <h3 id="major-projects-heading">Major Projects</h3>
+            <article class="project">
+              <div class="project-meta">2026</div>
+              <div class="project-content">
+                <h4>Anime Image Generation with Qwen</h4>
+                <p>Built a local Qwen-Image-2.1 pipeline for scenes, transparent character art, and reference-guided edits. Implemented PCA-based style steering and Metal weight reconstruction. On an Apple M4 Pro, the 8-step Turbo preset cut first-render times by 84.9–95.2% against 35-step Standard across four test cases.</p>
+                <div class="tags"><span>Image Generation</span><span>Style Steering</span><span>Metal</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/kimjongbin0209-ship-it/anime-image-gen-with-Qwen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-meta">2026<br />Team project</div>
+              <div class="project-content">
+                <h4>SceneGen · Wider Camera Motion in Text-to-3D Scenes</h4>
+                <p>Our team combined shared-latent cylindrical panoramas, shape-preserving depth correction, and Gaussian backgrounds to support wider camera motion. Across three scenes, the supported yaw range grew from ±15° to ±50° at a 1% threshold for missing pixels.</p>
+                <div class="tags"><span>Text-to-3D</span><span>Gaussian Splatting</span><span>Multiview Diffusion</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/kimjongbin0209-ship-it/SceneGen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-meta">2026<br />Team project</div>
+              <div class="project-content">
+                <h4>The Geometry of Creativity · Generative Art Analysis</h4>
+                <p>Our team compared FLUX and Qwen-Image generations with 360 artworks across six modern art movements using DINOv2 and SigLIP 2 embeddings. An interactive viewer shows how rule-guided edits change composition across successive generations.</p>
+                <div class="tags"><span>Generative Art</span><span>Image Embeddings</span><span>Digital Humanities</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/kimjongbin0209-ship-it/modern-art-AI-analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <a href="https://modern-art-ai-analysis.pages.dev/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+                </div>
+              </div>
+            </article>
             <article class="project">
               <div class="project-meta">2026</div>
               <div class="project-content">
@@ -342,11 +409,11 @@
         <p class="cv-intro">My education, research projects, publications, and awards, collected in one place. Available in English and Korean.</p>
         <div class="download-row">
           <div><h3>English</h3><p>Research CV · PDF</p></div>
-          <a class="text-link" href="resume_en_research.pdf?v=51c7467635c8" target="_blank" rel="noopener noreferrer">View CV <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+          <a class="text-link" href="resume_en_research.pdf?v=3bc1e24ea01d" target="_blank" rel="noopener noreferrer">View CV <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
         </div>
         <div class="download-row">
           <div><h3 lang="ko">한국어</h3><p>Korean CV · PDF</p></div>
-          <a class="text-link" href="resume_kr.pdf?v=3e171e0d6479" target="_blank" rel="noopener noreferrer" lang="ko">이력서 보기 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+          <a class="text-link" href="resume_kr.pdf?v=47b8ad9e9325" target="_blank" rel="noopener noreferrer" lang="ko">이력서 보기 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
         </div>
         <div class="cv-background"><a class="text-link" href="#education">Education <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a><a class="text-link" href="#awards">Awards <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a></div>
       </div>

@@ -149,7 +149,7 @@
     if (!root.classList.contains('cursor-visible')) { ringX = targetX; ringY = targetY; }
     dot.style.transform = `translate3d(${targetX}px, ${targetY}px, 0) translate(-50%, -50%)`;
     root.classList.add('custom-cursor', 'cursor-visible');
-    root.classList.toggle('cursor-hover', Boolean(event.target.closest('a, button, summary')));
+    root.classList.toggle('cursor-hover', Boolean(event.target.closest('a, button, summary, .philosophy-node')));
     if (!frame) frame = requestAnimationFrame(animateCursor);
     const withinHero = !hero.closest('[hidden]') && hero.contains(event.target);
     hero.classList.toggle('has-pointer', withinHero);

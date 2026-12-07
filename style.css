@@ -144,6 +144,98 @@ main { min-height: calc(100svh - 174px); }
 .project-content > p { max-width: 760px; }
 .research-interests { max-width: 760px; margin: 16px 0 0; padding-left: 20px; color: var(--text-light); }
 .research-interests li + li { margin-top: 12px; }
+.philosophy-questions { margin-bottom: 20px; color: var(--text); }
+.philosophy-map {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: 32px;
+  max-width: 790px;
+  min-inline-size: 0;
+  margin: 26px 0 24px;
+  padding: 0;
+  border: 0;
+}
+.philosophy-choice {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  clip-path: inset(50%);
+}
+.philosophy-diagram {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: 48px 96px 48px;
+  justify-items: center;
+}
+.philosophy-lines {
+  grid-area: 2 / 1 / 3 / -1;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--text-light);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.philosophy-lines path { vector-effect: non-scaling-stroke; }
+.philosophy-node {
+  position: relative;
+  display: grid;
+  place-content: center;
+  width: min(100%, 126px);
+  padding: 4px 8px;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.philosophy-node::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--vertex-color, var(--text-light));
+  border-radius: 50%;
+  background: var(--vertex-color, var(--background));
+  transform: translate(-50%, -50%);
+}
+@media (hover: hover) {
+  .philosophy-node:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+}
+.philosophy-node strong { color: inherit; font-size: 15px; line-height: 1.4; }
+.philosophy-node span { font-size: 12px; color: var(--text-light); }
+.philosophy-node[for="perspective-science"] { grid-area: 1 / 1 / 2 / -1; }
+.philosophy-node[for="perspective-science"]::after { top: 100%; }
+.philosophy-node[for="perspective-engineering"] { grid-area: 3 / 1; }
+.philosophy-node[for="perspective-philosophy"] { grid-area: 3 / 2; }
+.philosophy-details {
+  padding-left: 24px;
+  border-left: 1px solid var(--border);
+}
+.philosophy-panel { display: none; }
+.philosophy-panel h4 { font-size: 18px; line-height: 1.4; margin-bottom: 10px; }
+.philosophy-panel p { font-size: 15px; margin-bottom: 10px; }
+.philosophy-panel .text-link { color: var(--accent); font-size: 13px; }
+.philosophy-panel .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+#perspective-science:checked ~ .philosophy-details #science-perspective,
+#perspective-engineering:checked ~ .philosophy-details #engineering-perspective,
+#perspective-philosophy:checked ~ .philosophy-details #philosophy-perspective { display: block; }
+#perspective-science:checked ~ .philosophy-diagram label[for="perspective-science"],
+#perspective-engineering:checked ~ .philosophy-diagram label[for="perspective-engineering"],
+#perspective-philosophy:checked ~ .philosophy-diagram label[for="perspective-philosophy"] {
+  --vertex-color: var(--accent);
+  color: var(--accent);
+}
+#perspective-science:focus-visible ~ .philosophy-diagram label[for="perspective-science"],
+#perspective-engineering:focus-visible ~ .philosophy-diagram label[for="perspective-engineering"],
+#perspective-philosophy:focus-visible ~ .philosophy-diagram label[for="perspective-philosophy"] {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
 .tags { display: flex; flex-wrap: wrap; gap: 7px 16px; margin-top: 20px; }
 .tags span { font-size: 11px; color: var(--accent); }
 .tags span::before { content: "# "; opacity: 0.6; }
@@ -173,7 +265,7 @@ footer { padding: 25px 0; border-top: 1px solid var(--border); }
 .cursor-dot { width: 5px; height: 5px; background: var(--accent); }
 .cursor-ring { width: 28px; height: 28px; border: 1px solid var(--accent); transition: width 160ms, height 160ms, background-color 160ms; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  html.custom-cursor, html.custom-cursor a, html.custom-cursor button, html.custom-cursor summary { cursor: none; }
+  html.custom-cursor, html.custom-cursor a, html.custom-cursor button, html.custom-cursor summary, html.custom-cursor .philosophy-node { cursor: none; }
   html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block; }
   html.cursor-visible .cursor-dot { opacity: 1; }
   html.cursor-visible .cursor-ring { opacity: 0.45; }
@@ -233,6 +325,8 @@ footer { padding: 25px 0; border-top: 1px solid var(--border); }
   .section h2 { font-size: 32px; }
   .large-text { font-size: 20px; }
   .section .narrow > p:not(.large-text) { font-size: 15px; }
+  .philosophy-map { grid-template-columns: 1fr; gap: 16px; }
+  .philosophy-details { padding: 15px 0 0; border: 0; border-top: 1px solid var(--border); }
   .project, .publication, .timeline-item, .education-item { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
   .project h3, .project h4, .publication h3, .timeline-item h3, .education-item h3 { font-size: 20px; }
   .project-content > p { font-size: 14px; }
